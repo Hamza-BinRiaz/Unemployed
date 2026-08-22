@@ -4,7 +4,7 @@ import datetime
 system_state = {
     "engineer": "Hamza",
     "timestamp": datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
-    "status": "ONLINE",
+    "status": "ONLINE and FEATURE1",
     "directive": "Rest required. Ready for Day 1."
 }
 
